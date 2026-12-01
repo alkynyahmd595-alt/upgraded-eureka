@@ -1,16 +1,26 @@
 # جداول | Jadwal
-An Arabic-first Android table editor built with Kotlin and Jetpack Compose.
 
-## Features
-- Create and edit table cells.
-- Add rows and columns.
-- Style header and table colors.
-- Export tables as PNG images to the device Pictures/Jadwal folder.
-- Right-to-left Arabic-friendly interface.
-- Offline-first; no account or network permission required.
+محرّر جداول عربي بسيط لنظام Android، مبني باستخدام Kotlin وJetpack Compose.
 
-## Build
-Open with Android Studio or run:
-`gradle :app:assembleDebug`
+## المزايا الحالية
+- إنشاء جدول وتحرير محتوى الخلايا مباشرة.
+- إضافة الصفوف والأعمدة وحذفها.
+- تخصيص لون صف العناوين وحجم النص.
+- تصدير الجدول كصورة PNG إلى مجلد Pictures/Jadwal.
+- واجهة عربية من اليمين إلى اليسار.
+- يعمل دون اتصال بالإنترنت ولا يطلب صلاحية تخزين عامة.
 
-The GitHub Actions workflow builds a debug APK on every push and publishes it as a downloadable workflow artifact.
+## بناء التطبيق
+يتطلب البناء JDK 17 وAndroid SDK 36 وGradle 9.3.1.
+
+    gradle :app:assembleDebug
+
+ملف APK الناتج: app/build/outputs/apk/debug/app-debug.apk
+
+## البناء التلقائي
+يبدأ GitHub Actions عملية بناء Debug APK عند كل دفع إلى الفرع main، كما يمكن تشغيله يدوياً من تبويب Actions عبر خيار Android APK.
+
+بعد نجاح العملية، نزّل العنصر Jadwal-debug-apk من قسم Artifacts في صفحة تشغيل العملية، ثم فك ضغطه للحصول على app-debug.apk.
+
+## حالة المشروع
+هذا إصدار أولي (1.0.0). لا يُعد APK جاهزاً حتى يؤكد سجل GitHub Actions نجاح البناء.
