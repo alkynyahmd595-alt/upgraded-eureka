@@ -242,13 +242,13 @@ private fun exportTable(
         canvas.drawColor(android.graphics.Color.WHITE)
         val titlePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
             color = android.graphics.Color.rgb(23, 37, 84)
-            textSize = 52f
+            this.textSize = 52f
             typeface = android.graphics.Typeface.create("sans-serif", android.graphics.Typeface.BOLD)
             textAlign = Paint.Align.RIGHT
         }
         canvas.drawText(title.ifBlank { "جدولي" }, (width - padding).toFloat(), 92f, titlePaint)
         val bodyPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            textSize = textSize * 2.2f
+            this.textSize = textSize * 2.2f
             textAlign = Paint.Align.CENTER
             typeface = android.graphics.Typeface.create("sans-serif", android.graphics.Typeface.NORMAL)
         }
